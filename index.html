@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dulcería Mágica</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Dulces Candy <br>(っ´ω`)っ🍰｡☆</h1>
+        <img src="logo.jpg" alt="logo">
+        <button onclick="abrirCarrito()">🛒 Ver Carrito (<span id="contador">0</span>)</button>
+    </header>
+
+    <h2 style="text-align: center;">Para el antojo, la fiesta o el negocio</h2>
+    <h2 style="text-align: center;">Dulces de temporada</h2>
+    <h3 style="text-align: center;">(˶ᵔ ᵕ ᵔ˶)🍡</h3>
+
+    <div class="contenedor-productos">
+        
+     
+        <div class="tarjeta" onclick="abrirProducto('Galletas Navideñas de Capibara', 65, 'Deliciosa caja de galletas decoradas ideales para regalar.', 'navidad capi.jpg')">
+            <img src="navidad capi.jpg" alt="Producto 1">
+            <h3>Galletas Navideñas de Capibara</h3>
+            <p>$65</p>
+            <h5>6pz por paquete</h5>
+           
+        </div>
+
+
+        <div class="tarjeta" onclick="abrirProducto('Chocolates de Vino con Aroma', 178, 'Ricos chocolates surtidos en presentación navideña.', 'chocolates de navidad.webp')">
+            <img src="chocolates de navidad.webp" alt="Producto 2">
+            <h3>Chocolates de Vino con Aroma</h3>
+            <p>$178</p>
+            <h5>12pz por paquete</h5>
+        </div>
+
+        
+        <div class="tarjeta" onclick="abrirProducto('Botas Navideñas', 39, 'Variedad de dulces tradicionales y postres en caja especial.', 'bota.jpg')">
+            <img src="bota.jpg" alt="Producto 3">
+            <h3>Botas Navideñas</h3>
+            <p>$39</p>
+            <h5>24pz por paquete</h5>
+        </div>
+
+        
+        <div class="tarjeta" onclick="abrirProducto('Dulceros sorpresa', 98, 'Sorprendete con mucha variedad.', 'dulceros.webp')">
+            <img src="dulceros.webp" alt="Producto 2">
+            <h3>Dulceros sorpresa</h3>
+            <p>$98</p>
+            <h5>6pz por paquete</h5>
+        </div>
+
+        
+        <div class="tarjeta" onclick="abrirProducto('Galletas Estranjeras', 250, 'Dulce como una verdadera navidad.', 'galletas2.jpg')">
+            <img src="galletas2.jpg" alt="Producto 3">
+            <h3>Galletas Estranjeras</h3>
+            <p>$250</p>
+            <h5>15pz por paquete</h5>
+        </div>
+
+
+
+        <h2 style="text-align: center;">Dulces Méxicanos</h2>
+         <h3 style="text-align: center;"> (´∩｡• ᵕ •｡∩`)🍧｡･:*:･ﾟ★</h3>
+
+    <div class="contenedor-productos">
+
+
+
+
+        <div class="tarjeta" onclick="abrirProducto('Mazapan de La Rosa', 87, 'Date un gusto.', 'mazapan.webp')">
+            <img src="mazapan.webp" alt="Producto 1">
+            <h3>Mazapan de La Rosa</h3>
+            <p>$87</p>
+            <h5>60pz por paquete</h5>
+        </div>
+
+
+        <div class="tarjeta" onclick="abrirProducto('Pulparindo de La Rosa', 45, 'No te arrepentiras.', 'pulparino.webp')">
+            <img src="pulparino.webp" alt="Producto 2">
+            <h3>Pulparindo de La Rosa</h3>
+            <p>$45</p>
+            <h5>20pz por paquete</h5>
+        </div>
+
+        
+        <div class="tarjeta" onclick="abrirProducto('Aciditos', 55, 'Acido como el amor.', 'aciditos55.jpg')">
+            <img src="aciditos55.jpg" alt="Producto 3">
+            <h3>Aciditos</h3>
+            <p>$55</p>
+            <h5>100pz por paquete</h5>
+        </div>
+
+         <div class="tarjeta" onclick="abrirProducto('Pelon Rico', 77, 'Delicioso y suave.', 'pelon.avif')">
+            <img src="pelon.avif" alt="Producto 2">
+            <h3>Pelon Rico</h3>
+            <p>$77</p>
+            <h5>12pz por paquete</h5>
+        </div>
+
+        
+        <div class="tarjeta" onclick="abrirProducto('Lucas', 87, 'Pica Rico.', 'lucas.jpg')">
+            <img src="lucas.jpg" alt="Producto 3">
+            <h3>Lucas</h3>
+            <p>$87</p>
+            <h5>20pz por paquete</h5>
+        </div>
+        
+
+
+
+
+        <h2 style="text-align: center;">Dulces Asiáticos</h2>
+         <h3 style="text-align: center;"> ෆ╹ .̮ ╹ෆ🍮°•☆</h3>
+
+    <div class="contenedor-productos">
+
+
+
+
+
+          <div class="tarjeta" onclick="abrirProducto('Baca Blanca', 95, 'Deliciosa como la leche.', 'LECHEBLANCA.jpg')">
+            <img src="LECHEBLANCA.jpg" alt="Producto 1">
+            <h3>Baca Blanca</h3>
+            <p>$95</p>
+            <h5>16pz por paquete</h5>
+        </div>
+
+
+        <div class="tarjeta" onclick="abrirProducto('Pepero', 45, 'Es inevitable comer uno.', 'PEPERO.png')">
+            <img src="PEPERO.png" alt="Producto 2">
+            <h3>Pepero</h3>
+            <p>$45</p>
+            <h5>20pz por paquete</h5>
+        </div>
+
+        
+        <div class="tarjeta" onclick="abrirProducto('Peelerz ', 54, 'Pruevalo y no te arrepentiras.', 'PEELERZ.jpg')">
+            <img src="PEELERZ.jpg" alt="Producto 3">
+            <h3>Peelerz </h3>
+            <p>$54</p>
+            <h5>15pz por paquete</h5>
+        </div>
+
+         <div class="tarjeta" onclick="abrirProducto('Hello Mochi de Fresa', 77, 'Delicioso y sueve como una nube.', 'HELLOMOCHI.webp')">
+            <img src="HELLOMOCHI.webp" alt="Producto 2">
+            <h3>Hello Mochi de Fresa</h3>
+            <p>$77</p>
+            <h5>12pz por paquete</h5>
+        </div>
+
+        
+        <div class="tarjeta" onclick="abrirProducto('Yakul Coreano', 87, 'La vevida que te hara sonreir.', 'YAKUL.jpg')">
+            <img src="YAKUL.jpg" alt="Producto 3">
+            <h3>Yakul Coreano</h3>
+            <p>$102</p>
+            <h5>5pz por 300ml</h5>
+        </div>
+
+        
+        
+        <div class="tarjeta" onclick="abrirProducto('Pez Dulce', 120, 'Quien como Vero.', 'SAMANCO.webp')">
+            <img src="SAMANCO.webp" alt="Producto 3">
+            <h3>Pez Dulce</h3>
+            <p>$ 120</p>
+            <h5>10pz por paquete</h5>
+        </div>
+    </div>
+
+    <!-- VENTANA EMERGENTE DEL PRODUCTO (Con - y + y precio calculado) -->
+    <div id="ventana-producto" class="ventana">
+        <div class="caja-ventana">
+            <button class="btn-cerrar" onclick="cerrarProducto()">X</button>
+            <h2 id="titulo-modal">Nombre</h2>
+            
+            <img id="imagen-modal" src="" alt="Dulce" class="foto-grande">
+
+            <p id="descripcion-modal">Descripción</p>
+            <p>Precio unitario: $<strong><span id="precio-unitario">0</span></strong></p>
+
+           
+            <div style="margin: 12px 0;">
+                <button onclick="restarCantidad()">-</button>
+                <strong id="cantidad-elegida" style="margin: 0 12px; font-size: 18px;">1</strong>
+                <button onclick="sumarCantidad()">+</button>
+            </div>
+
+            <h3>Total a agregar: $<span id="precio-total-producto">0</span></h3>
+            
+            <button class="btn-verde" onclick="agregarAlCarrito()">Agregar al Carrito</button>
+        </div>
+    </div>
+
+    <div id="ventana-carrito" class="ventana">
+        <div class="caja-ventana">
+            <button class="btn-cerrar" onclick="cerrarCarrito()">X</button>
+            <h2>🛒 Tu Carrito</h2>
+            
+            <p id="lista-carrito">Tu carrito está vacío</p>
+            <h3>Total: $<span id="total-carrito">0</span></h3>
+            
+            <button class="btn-verde" onclick="irAPagar()">Finalizar Pedido</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

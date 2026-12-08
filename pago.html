@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Finalizar Pedido</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body onload="cargarDatosDePago()">
+
+    <header>
+        <h1>Finalizar Pedido ～(つ´∀)つ｡･:*:･ﾟ★🍭</h1>
+        <a href="index.html" style="color: white; font-weight: bold;">⬅️ Volver</a>
+    </header>
+
+    <div class="contenedor-pago">
+        
+    
+        <div class="caja-blanca">
+            <h2>Resumen de compra</h2>
+            <p>Cantidad total de productos: <strong id="cantidad-final">0</strong></p>
+            <p>Total a pagar: <strong>$<span id="total-final">0</span></strong></p>
+        </div>
+
+      
+        <div class="caja-blanca">
+            <h2>Agregar Datos</h2>
+            <p>Nombre:</p>
+            <input type="text" id="nombre-cliente" placeholder="Escribe tu nombre">
+            
+            <p>Dirección:</p>
+            <input type="text" id="direccion-cliente" placeholder="Escribe tu dirección">
+            
+            <p>Teléfono:</p>
+            <input type="text" id="telefono-cliente" placeholder="Escribe tu teléfono">
+            
+            <button class="btn-verde" onclick="confirmarPedido()">Confirmar</button>
+        </div>
+
+        <!-- Ticket -->
+        <div id="ticket" class="estilo-ticket">
+            <h3>========================</h3>
+            <h3>🧾 TICKET DE COMPRA 🧾</h3>
+            <p>DULCES CANDY
+            </p>
+            <h3>========================</h3>
+            <p><strong>Cliente:</strong> <span id="t-nombre"></span></p>
+            <p><strong>Dirección:</strong> <span id="t-direccion"></span></p>
+            <p><strong>Teléfono:</strong> <span id="t-telefono"></span></p>
+            <hr>
+            <p><strong>Cantidad de productos:</strong> <span id="t-cantidad"></span></p>
+            <h2>TOTAL: $<span id="t-total"></span></h2>
+            <h3>========================</h3>
+            <p>¡Gracias por su compra!</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
